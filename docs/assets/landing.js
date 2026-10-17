@@ -1,7 +1,7 @@
 // Landing page: filter pills + search over findings, and the performance chart
 document.addEventListener('DOMContentLoaded', function(){
   var tier = 'all', q = '';
-  var items = document.querySelectorAll('#list a, #cards .proj');
+  var items = document.querySelectorAll('#list a');
   function apply(){ var n = 0;
     items.forEach(function(el){ var ok = (tier === 'all' || el.dataset.tier === tier) && (!q || el.dataset.text.indexOf(q) > -1);
       el.hidden = !ok; if (ok && el.parentNode.id === 'list') n++; });
