@@ -165,7 +165,7 @@ def shell(active, title, heading, sub, body, extra_head=""):
     nav = "".join(f'<a href="{s}.html" class="{"on" if s == active else ""}">{icon(i)}<span>{e(n)}</span></a>'
                   + ('<div class="navlab">Product decisions</div>' if s == "index" else "") + ('<div class="navlab">Risk analytics</div>' if s == "steady-ride-fund" else "")
                   for s, n, i in NAV)
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="author" content="Gaurav Warke"><meta name="copyright" content="© 2026 Gaurav Warke. All rights reserved."><meta name="robots" content="noai, noimageai"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css?v={asset_version()}">{extra_head}

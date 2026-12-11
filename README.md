@@ -98,3 +98,10 @@ Python · pandas · NumPy · SciPy · statsmodels · matplotlib · yfinance · C
 - The tests show the evidence supports each explanation. They aren't controlled experiments and don't prove cause.
 
 *Not financial advice.*
+
+
+---
+
+## Copyright
+
+© 2026 Gaurav Warke. All rights reserved. This project is shared for viewing only. Copying, reusing, reverse engineering or using it to train AI is not permitted without written permission. See [LICENSE](LICENSE). To ask for permission, contact me on [LinkedIn](https://www.linkedin.com/in/gaurav-warke-b5493b394).
